@@ -24,8 +24,8 @@ const handFont = Handjet({
 })
 
 export const metadata: Metadata = {
-  title: "ZKET",
-  description: "Workshop on introductory zero knowledge",
+  title: "Interfaces",
+  description: "Biggest South Asian Web3 Conference",
 };
 
 export default function RootLayout({
