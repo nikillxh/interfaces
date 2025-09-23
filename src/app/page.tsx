@@ -121,148 +121,148 @@ The focus is Academia x Industry x Ethereum
         </thead>
         <tbody className="text-sm sm:text-lg">
           <tr>
-            <td className="border-2  px-2 py-2 text-center">
+            <td className="border-2 px-2 py-2 text-center">
               <pre className="text-center font-sans">{`10:30 AM\n-\n10:40 AM`}</pre>
             </td>
-            <td className="border-2  px-2 py-2 text-center">Opening Ceremony</td>
-            <td className="border-2  px-2 py-2 text-center">—</td>
-            <td className="border-2  px-2 py-2 text-center">—</td>
+            <td className="border-2 px-2 py-2 text-center">Opening Ceremony</td>
+            <td className="border-2 px-2 py-2 text-center">Ceremony</td>
+            <td className="border-2 px-2 py-2 text-center">All Attendees</td>
           </tr>
           <tr>
-            <td className="border-2  px-2 py-2 text-center">
-              <pre className="text-center font-sans">{`10:40 AM\n-\n11:00 AM`}</pre>
+            <td className="border-2 px-2 py-2 text-center">
+              <pre className="text-center font-sans">{`10:40 AM\n-\n11:10 AM`}</pre>
             </td>
-            <td className="border-2  px-2 py-2 text-center">Ethereum x India Use cases</td>
-            <td className="border-2  px-2 py-2 text-center">Fireside</td>
-            <td className="border-2  px-2 py-2 text-center">Aishwary</td>
+            <td className="border-2 px-2 py-2 text-center">Founders Journey in ETH</td>
+            <td className="border-2 px-2 py-2 text-center">Panel</td>
+            <td className="border-2 px-2 py-2 text-center">Manank, Harsh Rajat, Prof. Subodh</td>
           </tr>
           <tr>
-            <td className="border-2  px-2 py-2 text-center">
-              <pre className="text-center font-sans">{`11:00 AM\n-\n11:30 AM`}</pre>
+            <td className="border-2 px-2 py-2 text-center">
+              <pre className="text-center font-sans">{`11:10 AM\n-\n11:40 AM`}</pre>
             </td>
-            <td className="border-2  px-2 py-2 text-center">Founders Journey in ETH</td>
-            <td className="border-2  px-2 py-2 text-center">Panel</td>
-            <td className="border-2  px-2 py-2 text-center">Abhimanyu, Harsh Rajat</td>
+            <td className="border-2 px-2 py-2 text-center">Paranoia is the pill</td>
+            <td className="border-2 px-2 py-2 text-center">Panel</td>
+            <td className="border-2 px-2 py-2 text-center">Viraz, Rahul Saxena, Smit</td>
           </tr>
           <tr>
-            <td className="border-2  px-2 py-2 text-center">
-              <pre className="text-center font-sans">{`11:30 AM\n-\n12:00 PM`}</pre>
+            <td className="border-2 px-2 py-2 text-center">
+              <pre className="text-center font-sans">{`11:40 AM\n-\n12:00 PM`}</pre>
             </td>
-            <td className="border-2  px-2 py-2 text-center">Paranoia is the pill</td>
-            <td className="border-2  px-2 py-2 text-center">Panel</td>
-            <td className="border-2  px-2 py-2 text-center">Viraz, Rahul Saxena, Smit, Anto</td>
+            <td className="border-2 px-2 py-2 text-center">Zero Knowledge</td>
+            <td className="border-2 px-2 py-2 text-center">Talk/Fireside</td>
+            <td className="border-2 px-2 py-2 text-center">Abix</td>
           </tr>
           <tr>
-            <td className="border-2  px-2 py-2 text-center">
+            <td className="border-2 px-2 py-2 text-center">
               <pre className="text-center font-sans">{`12:00 PM\n-\n12:20 PM`}</pre>
             </td>
-            <td className="border-2  px-2 py-2 text-center">Scaling Liquid Staking and Restaking</td>
-            <td className="border-2  px-2 py-2 text-center">Talk</td>
-            <td className="border-2  px-2 py-2 text-center">Bharath - ChainLink</td>
+            <td className="border-2 px-2 py-2 text-center">Ethereum x India Use cases</td>
+            <td className="border-2 px-2 py-2 text-center">Fireside</td>
+            <td className="border-2 px-2 py-2 text-center">Aishwary</td>
           </tr>
           <tr>
-            <td className="border-2  px-2 py-2 text-center">
-              <pre className="text-center font-sans">{`12:20 PM\n-\n12:40 PM`}</pre>
+            <td className="border-2 px-2 py-2 text-center">
+              <pre className="text-center font-sans">{`12:20 PM\n-\n01:00 PM`}</pre>
             </td>
-            <td className="border-2  px-2 py-2 text-center">ZK+/Privacy</td>
-            <td className="border-2  px-2 py-2 text-center">Talk/Fireside</td>
-            <td className="border-2  px-2 py-2 text-center">Abix+, Remi+, Ian</td>
+            <td className="border-2 px-2 py-2 text-center">Nanograma</td>
+            <td className="border-2 px-2 py-2 text-center">Talk</td>
+            <td className="border-2 px-2 py-2 text-center">Yesh/KC</td>
           </tr>
           <tr>
-            <td className="border-2  px-2 py-2 text-center">
-              <pre className="text-center font-sans">{`12:40 PM\n-\n01:00 PM`}</pre>
-            </td>
-            <td className="border-2  px-2 py-2 text-center">AI x Public Goods</td>
-            <td className="border-2  px-2 py-2 text-center">Talk</td>
-            <td className="border-2  px-2 py-2 text-center">Devansh - EF</td>
-          </tr>
-          <tr>
-            <td className="border-2  px-2 py-2 text-center">
+            <td className="border-2 px-2 py-2 text-center">
               <pre className="text-center font-sans">{`01:00 PM\n-\n02:00 PM`}</pre>
             </td>
-            <td className="border-2  px-2 py-2 text-center">Lunch</td>
-            <td className="border-2  px-2 py-2 text-center">—</td>
-            <td className="border-2  px-2 py-2 text-center">—</td>
+            <td className="border-2 px-2 py-2 text-center">Lunch</td>
+            <td className="border-2 px-2 py-2 text-center">Break</td>
+            <td className="border-2 px-2 py-2 text-center">Break</td>
           </tr>
           <tr>
-            <td className="border-2  px-2 py-2 text-center">
+            <td className="border-2 px-2 py-2 text-center">
               <pre className="text-center font-sans">{`02:00 PM\n-\n02:40 PM`}</pre>
             </td>
-            <td className="border-2  px-2 py-2 text-center">Ethereum x Academia</td>
-            <td className="border-2  px-2 py-2 text-center">Talk</td>
-            <td className="border-2  px-2 py-2 text-center">Vitalik</td>
+            <td className="border-2 px-2 py-2 text-center">Ethereum x Academia</td>
+            <td className="border-2 px-2 py-2 text-center">Talk</td>
+            <td className="border-2 px-2 py-2 text-center">Vitalik</td>
           </tr>
           <tr>
-            <td className="border-2  px-2 py-2 text-center">
+            <td className="border-2 px-2 py-2 text-center">
               <pre className="text-center font-sans">{`02:40 PM\n-\n03:30 PM`}</pre>
             </td>
-            <td className="border-2  px-2 py-2 text-center">Train the trainers</td>
-            <td className="border-2  px-2 py-2 text-center">Workshop</td>
-            <td className="border-2  px-2 py-2 text-center">Austin</td>
+            <td className="border-2 px-2 py-2 text-center">Train the trainers</td>
+            <td className="border-2 px-2 py-2 text-center">Workshop</td>
+            <td className="border-2 px-2 py-2 text-center">Austin</td>
           </tr>
           <tr>
-            <td className="border-2  px-2 py-2 text-center">
+            <td className="border-2 px-2 py-2 text-center">
               <pre className="text-center font-sans">{`03:30 PM\n-\n03:50 PM`}</pre>
             </td>
-            <td className="border-2  px-2 py-2 text-center">Internet Capital Markets</td>
-            <td className="border-2  px-2 py-2 text-center">Fireside</td>
-            <td className="border-2  px-2 py-2 text-center">Srijan - Noice</td>
+            <td className="border-2 px-2 py-2 text-center">Internet Capital Markets</td>
+            <td className="border-2 px-2 py-2 text-center">Fireside</td>
+            <td className="border-2 px-2 py-2 text-center">Srijan - Noice</td>
           </tr>
           <tr>
-            <td className="border-2  px-2 py-2 text-center">
+            <td className="border-2 px-2 py-2 text-center">
               <pre className="text-center font-sans">{`03:50 PM\n-\n04:30 PM`}</pre>
             </td>
-            <td className="border-2  px-2 py-2 text-center">Students Journey in Ethereum</td>
-            <td className="border-2  px-2 py-2 text-center">Panel</td>
-            <td className="border-2  px-2 py-2 text-center">apoorv, gautam, austin</td>
+            <td className="border-2 px-2 py-2 text-center">Students Journey in Ethereum</td>
+            <td className="border-2 px-2 py-2 text-center">Panel</td>
+            <td className="border-2 px-2 py-2 text-center">Manoj, Gautam, Austin, Apoorv.eth</td>
           </tr>
           <tr>
-            <td className="border-2  px-2 py-2 text-center">
-              <pre className="text-center font-sans">{`04:30 PM\n-\n04:50 PM`}</pre>
+            <td className="border-2 px-2 py-2 text-center">
+              <pre className="text-center font-sans">{`04:30 PM\n-\n04:45 PM`}</pre>
             </td>
-            <td className="border-2  px-2 py-2 text-center">Snacks</td>
-            <td className="border-2  px-2 py-2 text-center">—</td>
-            <td className="border-2  px-2 py-2 text-center">—</td>
+            <td className="border-2 px-2 py-2 text-center">Building Community with Education, Tools and Mentorship</td>
+            <td className="border-2 px-2 py-2 text-center">Talk</td>
+            <td className="border-2 px-2 py-2 text-center">Kevin</td>
           </tr>
           <tr>
-            <td className="border-2  px-2 py-2 text-center">
-              <pre className="text-center font-sans">{`04:50 PM\n-\n05:20 PM`}</pre>
+            <td className="border-2 px-2 py-2 text-center">
+              <pre className="text-center font-sans">{`04:45 PM\n-\n05:00 PM`}</pre>
             </td>
-            <td className="border-2  px-2 py-2 text-center">Rollup the Sleeves</td>
-            <td className="border-2  px-2 py-2 text-center">Talk</td>
-            <td className="border-2  px-2 py-2 text-center">Prabal - Avail</td>
+            <td className="border-2 px-2 py-2 text-center">Snacks</td>
+            <td className="border-2 px-2 py-2 text-center">Break</td>
+            <td className="border-2 px-2 py-2 text-center">Break</td>
           </tr>
           <tr>
-            <td className="border-2  px-2 py-2 text-center">
-              <pre className="text-center font-sans">{`05:20 PM\n-\n05:40 PM`}</pre>
+            <td className="border-2 px-2 py-2 text-center">
+              <pre className="text-center font-sans">{`05:00 PM\n-\n05:30 PM`}</pre>
             </td>
-            <td className="border-2  px-2 py-2 text-center">Decentralised Cloud</td>
-            <td className="border-2  px-2 py-2 text-center">Talk</td>
-            <td className="border-2  px-2 py-2 text-center">Anto - Eigenlayer</td>
+            <td className="border-2 px-2 py-2 text-center">Rollup the Sleeves</td>
+            <td className="border-2 px-2 py-2 text-center">Talk</td>
+            <td className="border-2 px-2 py-2 text-center">Prabal - Avail</td>
           </tr>
           <tr>
-            <td className="border-2  px-2 py-2 text-center">
-              <pre className="text-center font-sans">{`05:40 PM\n-\n06:00 PM`}</pre>
+            <td className="border-2 px-2 py-2 text-center">
+              <pre className="text-center font-sans">{`05:30 PM\n-\n05:50 PM`}</pre>
             </td>
-            <td className="border-2  px-2 py-2 text-center">Perpetuals</td>
-            <td className="border-2  px-2 py-2 text-center">Fireside</td>
-            <td className="border-2  px-2 py-2 text-center">Gautam - PolynomialFi</td>
+            <td className="border-2 px-2 py-2 text-center">Decentralised Cloud</td>
+            <td className="border-2 px-2 py-2 text-center">Talk</td>
+            <td className="border-2 px-2 py-2 text-center">Anto - Eigenlayer</td>
           </tr>
           <tr>
-            <td className="border-2  px-2 py-2 text-center">
-              <pre className="text-center font-sans">{`06:00 PM\n-\n06:30 PM`}</pre>
+            <td className="border-2 px-2 py-2 text-center">
+              <pre className="text-center font-sans">{`05:50 PM\n-\n06:10 PM`}</pre>
             </td>
-            <td className="border-2  px-2 py-2 text-center">Block Train Demos</td>
-            <td className="border-2  px-2 py-2 text-center">—</td>
-            <td className="border-2  px-2 py-2 text-center">—</td>
+            <td className="border-2 px-2 py-2 text-center">Perpetuals</td>
+            <td className="border-2 px-2 py-2 text-center">Fireside</td>
+            <td className="border-2 px-2 py-2 text-center">Gautam - PolynomialFi</td>
           </tr>
           <tr>
-            <td className="border-2  px-2 py-2 text-center">
-              <pre className="text-center font-sans">{`06:30 PM\n-\n06:45 PM`}</pre>
+            <td className="border-2 px-2 py-2 text-center">
+              <pre className="text-center font-sans">{`06:10 PM\n-\n06:40 PM`}</pre>
             </td>
-            <td className="border-2  px-2 py-2 text-center">Closing Ceremony</td>
-            <td className="border-2  px-2 py-2 text-center">—</td>
-            <td className="border-2  px-2 py-2 text-center">—</td>
+            <td className="border-2 px-2 py-2 text-center">Block Train Demos</td>
+            <td className="border-2 px-2 py-2 text-center">Demo</td>
+            <td className="border-2 px-2 py-2 text-center">Team</td>
+          </tr>
+          <tr>
+            <td className="border-2 px-2 py-2 text-center">
+              <pre className="text-center font-sans">{`06:40 PM\n-\n06:45 PM`}</pre>
+            </td>
+            <td className="border-2 px-2 py-2 text-center">Closing Ceremony</td>
+            <td className="border-2 px-2 py-2 text-center">Ceremony</td>
+            <td className="border-2 px-2 py-2 text-center">All Attendees</td>
           </tr>
         </tbody>
 
