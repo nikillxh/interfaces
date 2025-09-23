@@ -122,7 +122,7 @@ The focus is Academia x Industry x Ethereum
         <tbody className="text-sm sm:text-lg">
           <tr>
             <td className="border-2 px-2 py-2 text-center">
-              <pre className="text-center font-sans">{`10:30 AM\n-\n10:40 AM`}</pre>
+              <pre className="text-center font-sans">{`11:00 AM\n-\n11:10 AM`}</pre>
             </td>
             <td className="border-2 px-2 py-2 text-center">Opening Ceremony</td>
             <td className="border-2 px-2 py-2 text-center">Ceremony</td>
@@ -130,7 +130,7 @@ The focus is Academia x Industry x Ethereum
           </tr>
           <tr>
             <td className="border-2 px-2 py-2 text-center">
-              <pre className="text-center font-sans">{`10:40 AM\n-\n11:10 AM`}</pre>
+              <pre className="text-center font-sans">{`11:10 AM\n-\n11:40 AM`}</pre>
             </td>
             <td className="border-2 px-2 py-2 text-center">Founders Journey in ETH</td>
             <td className="border-2 px-2 py-2 text-center">Panel</td>
@@ -138,7 +138,7 @@ The focus is Academia x Industry x Ethereum
           </tr>
           <tr>
             <td className="border-2 px-2 py-2 text-center">
-              <pre className="text-center font-sans">{`11:10 AM\n-\n11:40 AM`}</pre>
+              <pre className="text-center font-sans">{`11:40 AM\n-\n12:10 PM`}</pre>
             </td>
             <td className="border-2 px-2 py-2 text-center">Paranoia is the pill</td>
             <td className="border-2 px-2 py-2 text-center">Panel</td>
@@ -146,7 +146,7 @@ The focus is Academia x Industry x Ethereum
           </tr>
           <tr>
             <td className="border-2 px-2 py-2 text-center">
-              <pre className="text-center font-sans">{`11:40 AM\n-\n12:00 PM`}</pre>
+              <pre className="text-center font-sans">{`12:10 PM\n-\n12:30 PM`}</pre>
             </td>
             <td className="border-2 px-2 py-2 text-center">Zero Knowledge</td>
             <td className="border-2 px-2 py-2 text-center">Talk/Fireside</td>
@@ -154,7 +154,7 @@ The focus is Academia x Industry x Ethereum
           </tr>
           <tr>
             <td className="border-2 px-2 py-2 text-center">
-              <pre className="text-center font-sans">{`12:00 PM\n-\n12:20 PM`}</pre>
+              <pre className="text-center font-sans">{`12:30 PM\n-\n12:50 PM`}</pre>
             </td>
             <td className="border-2 px-2 py-2 text-center">Ethereum x India Use cases</td>
             <td className="border-2 px-2 py-2 text-center">Fireside</td>
@@ -162,7 +162,7 @@ The focus is Academia x Industry x Ethereum
           </tr>
           <tr>
             <td className="border-2 px-2 py-2 text-center">
-              <pre className="text-center font-sans">{`12:20 PM\n-\n01:00 PM`}</pre>
+              <pre className="text-center font-sans">{`12:50 PM\n-\n01:30 PM`}</pre>
             </td>
             <td className="border-2 px-2 py-2 text-center">Nanograma</td>
             <td className="border-2 px-2 py-2 text-center">Talk</td>
@@ -170,7 +170,7 @@ The focus is Academia x Industry x Ethereum
           </tr>
           <tr>
             <td className="border-2 px-2 py-2 text-center">
-              <pre className="text-center font-sans">{`01:00 PM\n-\n02:00 PM`}</pre>
+              <pre className="text-center font-sans">{`01:30 PM\n-\n02:10 PM`}</pre>
             </td>
             <td className="border-2 px-2 py-2 text-center">Lunch</td>
             <td className="border-2 px-2 py-2 text-center">Break</td>
@@ -178,7 +178,7 @@ The focus is Academia x Industry x Ethereum
           </tr>
           <tr>
             <td className="border-2 px-2 py-2 text-center">
-              <pre className="text-center font-sans">{`02:00 PM\n-\n02:40 PM`}</pre>
+              <pre className="text-center font-sans">{`02:10 PM\n-\n02:50 PM`}</pre>
             </td>
             <td className="border-2 px-2 py-2 text-center">Ethereum x Academia</td>
             <td className="border-2 px-2 py-2 text-center">Talk</td>
@@ -186,7 +186,7 @@ The focus is Academia x Industry x Ethereum
           </tr>
           <tr>
             <td className="border-2 px-2 py-2 text-center">
-              <pre className="text-center font-sans">{`02:40 PM\n-\n03:30 PM`}</pre>
+              <pre className="text-center font-sans">{`02:50 PM\n-\n03:40 PM`}</pre>
             </td>
             <td className="border-2 px-2 py-2 text-center">Train the trainers</td>
             <td className="border-2 px-2 py-2 text-center">Workshop</td>
@@ -194,7 +194,7 @@ The focus is Academia x Industry x Ethereum
           </tr>
           <tr>
             <td className="border-2 px-2 py-2 text-center">
-              <pre className="text-center font-sans">{`03:30 PM\n-\n03:50 PM`}</pre>
+              <pre className="text-center font-sans">{`03:40 PM\n-\n04:00 PM`}</pre>
             </td>
             <td className="border-2 px-2 py-2 text-center">Internet Capital Markets</td>
             <td className="border-2 px-2 py-2 text-center">Fireside</td>
@@ -202,7 +202,7 @@ The focus is Academia x Industry x Ethereum
           </tr>
           <tr>
             <td className="border-2 px-2 py-2 text-center">
-              <pre className="text-center font-sans">{`03:50 PM\n-\n04:30 PM`}</pre>
+              <pre className="text-center font-sans">{`04:00 PM\n-\n04:40 PM`}</pre>
             </td>
             <td className="border-2 px-2 py-2 text-center">Students Journey in Ethereum</td>
             <td className="border-2 px-2 py-2 text-center">Panel</td>
@@ -210,7 +210,7 @@ The focus is Academia x Industry x Ethereum
           </tr>
           <tr>
             <td className="border-2 px-2 py-2 text-center">
-              <pre className="text-center font-sans">{`04:30 PM\n-\n04:45 PM`}</pre>
+              <pre className="text-center font-sans">{`04:40 PM\n-\n04:55 PM`}</pre>
             </td>
             <td className="border-2 px-2 py-2 text-center">Building Community with Education, Tools and Mentorship</td>
             <td className="border-2 px-2 py-2 text-center">Talk</td>
@@ -218,7 +218,7 @@ The focus is Academia x Industry x Ethereum
           </tr>
           <tr>
             <td className="border-2 px-2 py-2 text-center">
-              <pre className="text-center font-sans">{`04:45 PM\n-\n05:00 PM`}</pre>
+              <pre className="text-center font-sans">{`04:55 PM\n-\n05:10 PM`}</pre>
             </td>
             <td className="border-2 px-2 py-2 text-center">Snacks</td>
             <td className="border-2 px-2 py-2 text-center">Break</td>
@@ -226,7 +226,7 @@ The focus is Academia x Industry x Ethereum
           </tr>
           <tr>
             <td className="border-2 px-2 py-2 text-center">
-              <pre className="text-center font-sans">{`05:00 PM\n-\n05:30 PM`}</pre>
+              <pre className="text-center font-sans">{`05:10 PM\n-\n05:40 PM`}</pre>
             </td>
             <td className="border-2 px-2 py-2 text-center">Rollup the Sleeves</td>
             <td className="border-2 px-2 py-2 text-center">Talk</td>
@@ -234,7 +234,7 @@ The focus is Academia x Industry x Ethereum
           </tr>
           <tr>
             <td className="border-2 px-2 py-2 text-center">
-              <pre className="text-center font-sans">{`05:30 PM\n-\n05:50 PM`}</pre>
+              <pre className="text-center font-sans">{`05:40 PM\n-\n06:00 PM`}</pre>
             </td>
             <td className="border-2 px-2 py-2 text-center">Decentralised Cloud</td>
             <td className="border-2 px-2 py-2 text-center">Talk</td>
@@ -242,7 +242,7 @@ The focus is Academia x Industry x Ethereum
           </tr>
           <tr>
             <td className="border-2 px-2 py-2 text-center">
-              <pre className="text-center font-sans">{`05:50 PM\n-\n06:10 PM`}</pre>
+              <pre className="text-center font-sans">{`06:00 PM\n-\n06:20 PM`}</pre>
             </td>
             <td className="border-2 px-2 py-2 text-center">Perpetuals</td>
             <td className="border-2 px-2 py-2 text-center">Fireside</td>
@@ -250,7 +250,7 @@ The focus is Academia x Industry x Ethereum
           </tr>
           <tr>
             <td className="border-2 px-2 py-2 text-center">
-              <pre className="text-center font-sans">{`06:10 PM\n-\n06:40 PM`}</pre>
+              <pre className="text-center font-sans">{`06:20 PM\n-\n06:40 PM`}</pre>
             </td>
             <td className="border-2 px-2 py-2 text-center">Block Train Demos</td>
             <td className="border-2 px-2 py-2 text-center">Demo</td>
